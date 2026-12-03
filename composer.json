@@ -1,0 +1,11 @@
+{
+    "name": "awebvision/bottrafficmonitor",
+    "description": "Bot traffic monitoring and IP or user-agent blocking for PrestaShop",
+    "license": "proprietary",
+    "type": "prestashop-module",
+    "autoload": {
+        "psr-4": {
+            "BotTrafficMonitor\\": "src/"
+        }
+    }
+}

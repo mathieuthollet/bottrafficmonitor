@@ -1,0 +1,12 @@
+{shop_name}
+
+Pic de trafic détecté : seuil de {threshold} requêtes journalisées atteint en {minutes} minutes.
+Pour chaque entrée : requêtes totales, puis requêtes bloquées.
+
+Adresses IP :
+{alert_ips_text}
+
+User-Agents :
+{alert_user_agents_text}
+
+Consultez les logs et ajoutez des règles de blocage dans le module Bot Traffic Monitor.

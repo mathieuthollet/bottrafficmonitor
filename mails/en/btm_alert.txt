@@ -1,0 +1,12 @@
+{shop_name}
+
+Traffic spike detected: threshold of {threshold} logged requests reached in {minutes} minutes.
+Each entry shows total requests, then blocked requests.
+
+IP addresses:
+{alert_ips_text}
+
+User-Agents:
+{alert_user_agents_text}
+
+Review the logs and add blocking rules in the Bot Traffic Monitor module.

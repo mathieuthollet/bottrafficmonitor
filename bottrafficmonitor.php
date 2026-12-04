@@ -35,7 +35,7 @@ class BotTrafficMonitor extends Module
     {
         $this->name = 'bottrafficmonitor';
         $this->tab = 'administration';
-        $this->version = '1.1.1';
+        $this->version = '1.1.2';
         $this->author = 'AWebVision';
         $this->need_instance = 0;
         $this->bootstrap = true;

@@ -289,6 +289,13 @@ class RuleManager
             && self::firstMatch($rules['block_ua'], $userAgent, $now) !== null;
     }
 
+    public static function allowsUserAgent($userAgent)
+    {
+        $rules = self::getCompiledRules();
+
+        return self::firstMatch($rules['allow_ua'], $userAgent, time()) !== null;
+    }
+
     /**
      * @param array $rule keys target, match_type and value
      */

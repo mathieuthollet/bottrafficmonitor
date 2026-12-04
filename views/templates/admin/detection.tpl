@@ -30,7 +30,7 @@
         <li>{l s='Independently of detection, every request is checked against your rules. A whitelisted IP address is never blocked. Otherwise, the visitor is blocked if the IP address matches a blocking rule (exact address, CIDR range or IP range) or if the User-Agent matches a blocking rule (text or regular expression), unless a whitelisted User-Agent matches.' mod='bottrafficmonitor'}</li>
         <li>{l s='Blocked requests are logged even when the User-Agent contains no keyword, and counted on each rule. Rules can have an expiration date.' mod='bottrafficmonitor'}</li>
         <li>{l s='If a maximum number of requests per minute is configured, an IP exceeding it is blocked temporarily by an automatic rule.' mod='bottrafficmonitor'}</li>
-        <li>{l s='When an IP or User-Agent reaches the threshold of logged requests over 10 minutes, an e-mail alert is sent. Each IP or User-Agent is alerted at most once per hour.' mod='bottrafficmonitor'}</li>
+        <li>{l s='When an IP or User-Agent reaches the threshold of logged requests over 10 minutes, an e-mail alert is sent. Each IP or User-Agent is alerted at most once per hour.' mod='bottrafficmonitor'} {l s='Whitelisted User-Agents do not trigger User-Agent alerts, but their requests still count towards IP alerts.' mod='bottrafficmonitor'}</li>
     </ol>
     <h4>{l s='Keywords searched in the User-Agent' mod='bottrafficmonitor'}</h4>
     <p>

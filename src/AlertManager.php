@@ -145,6 +145,9 @@ class AlertManager
         }
         $result = array();
         foreach ($rows as $row) {
+            if ($column === 'user_agent' && RuleManager::allowsUserAgent($row['value'])) {
+                continue;
+            }
             $key = hash('sha256', $column . "\0" . $row['value']);
             if (!isset($sent[$key])) {
                 $result[] = array('key' => $key, 'value' => $row['value'], 'hits' => (int) $row['hits'], 'blocked' => (int) $row['blocked']);

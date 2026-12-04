@@ -186,6 +186,7 @@ $_MODULE['<{bottrafficmonitor}prestashop>configurationpage_0abb91a13c6388112e682
 $_MODULE['<{bottrafficmonitor}prestashop>configurationpage_9c08a1bc6be7b96cba47d64fbae05e64'] = 'Les visites de bots détectés et les requêtes bloquées sont comptabilisées. L’analyse est effectuée au maximum une fois par minute lorsqu’une requête est journalisée.';
 $_MODULE['<{bottrafficmonitor}prestashop>configurationpage_30f5d86c785080078305a499b6603d0b'] = 'Séparez les adresses par des virgules. L’e-mail de la boutique est utilisé si le champ est vide. Chaque IP ou User-Agent fait l’objet d’une alerte au maximum par heure.';
 $_MODULE['<{bottrafficmonitor}prestashop>detection_608d00cc0c3891f03edcafe13c7bd207'] = 'Lorsqu’une IP ou un User-Agent atteint le seuil de requêtes journalisées en 10 minutes, une alerte est envoyée par e-mail. Chaque IP ou User-Agent fait l’objet d’une alerte au maximum par heure.';
+$_MODULE['<{bottrafficmonitor}prestashop>detection_72331f8a874bee83b50b6e7bf1764b12'] = 'Les User-Agents en liste blanche ne déclenchent pas d’alerte User-Agent, mais leurs requêtes restent comptabilisées pour les alertes IP.';
 $_MODULE['<{bottrafficmonitor}prestashop>configurationpage_b264c5ddf76b90a352f8474704e552f9'] = 'Impossible de charger les statistiques du tableau de bord.';
 $_MODULE['<{bottrafficmonitor}prestashop>dashboard_314b6fc6223d17620f86d6230ba8789d'] = 'Par minute';
 $_MODULE['<{bottrafficmonitor}prestashop>dashboard_85b4422b02db83378011d0a346114e73'] = 'Par heure';
